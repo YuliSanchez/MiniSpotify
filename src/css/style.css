@@ -1,0 +1,105 @@
+.btn-play {
+  background: #282828; /* Negro sólido */
+  color: white; /* Icono */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 1.5rem;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-play:hover {
+  transform: scale(1.15);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+}
+
+.btn-prev, .btn-next {
+  background: #282828;
+  color: #fff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  border: none;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-prev:hover, .btn-next:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+.volume-slider-fill {
+  -webkit-appearance: none;
+  width: 120px;
+  height: 6px;
+  border-radius: 3px;
+  background: #404040; /* gris inicial */
+  outline: none;
+  cursor: pointer;
+}
+
+.volume-slider-fill::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 0;
+  height: 0;
+  background: transparent;
+}
+
+.volume-slider-fill::-moz-range-thumb {
+  width: 0;
+  height: 0;
+  background: transparent;
+  border: none;
+}
+/*Barra de busqueda*/
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px; /* ancho máximo de la barra */
+  margin: 1.5rem auto; /* centrado horizontal con margen vertical */
+}
+
+.search-bar {
+  width: 100%; /* ocupa todo el contenedor */
+  padding: 12px 20px 12px 45px; /* padding-left para la lupa */
+  border-radius: 25px;
+  border: none;
+  background-color: #2c2c2c;
+  color: #fff;
+  font-size: 1.1rem;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  transition: all 0.2s;
+  box-sizing: border-box; /* importante para que el padding no haga overflow */
+}
+
+.search-bar::placeholder {
+  color: #b3b3b3;
+}
+
+.search-bar:focus {
+  background-color: #3a3a3a;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b3b3b3;
+  font-size: 1.2rem;
+  pointer-events: none; /* no bloquea el input */
+}
