@@ -10,91 +10,6 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
   <link href="../css/style.css" rel="stylesheet">
-  <style>
-    :root {
-      --spotify-green: #1DB954;
-      --bg-dark: #121212;
-      --card-dark: #181818;
-      --muted: #b3b3b3;
-    }
-
-    body {
-      background: linear-gradient(180deg, #0f0f0f 0%, #121212 100%);
-      color: #fff;
-      min-height: 100vh;
-    }
-
-    .app-shell {
-      height: 100vh;
-      display: grid;
-      grid-template-columns: 240px 1fr;
-    }
-
-    .sidebar {
-      background: linear-gradient(180deg, #000000 0%, #0d0d0d 100%);
-      padding: 1rem 0.5rem;
-    }
-
-    .brand {
-      font-weight: 800;
-      color: var(--spotify-green);
-      font-size: 1.1rem
-    }
-
-    .nav-link {
-      color: var(--muted);
-    }
-
-    .nav-link.active,
-    .nav-link:hover {
-      color: #fff
-    }
-
-    .playlist-card {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
-      border-radius: 8px;
-      padding: 12px;
-    }
-
-    .big-hero {
-      background: linear-gradient(90deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
-      border-radius: 12px;
-      padding: 18px
-    }
-
-    .track-player {
-      height: 80px;
-      background: #0f0f0f;
-      border-top: 1px solid rgba(255, 255, 255, 0.04);
-      display: flex;
-      align-items: center;
-      padding: 0 1rem;
-    }
-
-    .muted {
-      color: var(--muted)
-    }
-
-    .rounded-album {
-      border-radius: 8px;
-    }
-
-    .search-input {
-      background: #121212;
-      border: 1px solid rgba(255, 255, 255, 0.03);
-      color: #fff
-    }
-
-    @media (max-width: 991px) {
-      .app-shell {
-        grid-template-columns: 1fr
-      }
-
-      .sidebar {
-        display: none
-      }
-    }
-  </style>
 </head>
 
 <body>
@@ -138,39 +53,73 @@
 
     <!-- MAIN -->
     <main class="p-4">
-      <div class="d-flex justify-content-between align-items-center mb-4">
-        <div class="d-flex align-items-center gap-3">
-          <h2 class="mb-0">Inicio</h2>
-          <span class="muted">Recomendado para ti</span>
+      <div class="header-container d-flex align-items-center">
+
+        <div id="app-sections-buttons" class="d-flex align-items-center gap-2 me-2">
+
         </div>
-        <div class="search-container">
-          <i class="bi bi-search search-icon"></i>
-          <input type="text" class="search-bar" placeholder="Buscar canciones, artistas o podcasts">
+
+        <!-- Contenedor central: Home + barra de búsqueda -->
+        <div class="d-flex align-items-center gap-2 central-group">
+          <button class="btn-home d-flex align-items-center justify-content-center">
+            <i class="bi bi-house-fill"></i>
+          </button>
+          <div class="search-container">
+            <i class="bi bi-search search-icon"></i>
+            <input type="text" class="search-bar" placeholder="Buscar canciones, artistas o podcasts">
+          </div>
         </div>
-        <button class="btn btn-outline-light btn-sm">Cuenta</button>
+
+        <div class="d-flex align-items-center ms-auto">
+
+          <!-- Grupo de botones de icono y cuenta -->
+          <div class="d-flex align-items-center gap-1">
+
+            <!-- Botón de notificaciones -->
+            <button class="btn-icon">
+              <i class="bi bi-bell-fill"></i>
+            </button>
+
+            <!-- Botón de amigos -->
+            <button class="btn-icon">
+              <i class="bi bi-people-fill"></i>
+            </button>
+
+            <!-- Botón cuenta a la derecha -->
+            <div class="ms-auto">
+              <button class="btn-account d-flex align-items-center justify-content-center">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Yuli" alt="Cuenta" class="account-img">
+              </button>
+            </div>
+          </div>
+        </div>
+
+
       </div>
 
-      <div class="row g-4">
+      <section id="inicio" class="row g-4">
         <div class="col-lg-8">
-          <div class="big-hero d-flex gap-3 align-items-center">
-            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=George" width="140" height="140"
-              class="rounded-album" alt="Mi mezcla" />
+          <!-- Hero -->
+          <div class="big-hero d-flex gap-3 align-items-center flex-wrap">
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=George" class="rounded-album hero-img"
+              alt="Mi mezcla" />
             <div>
               <h5 class="mb-1">Tu mezcla diaria</h5>
               <p class="muted mb-2">Basado en lo que escuchas recientemente</p>
-              <div class="d-flex gap-2">
+              <div class="d-flex gap-2 flex-wrap">
                 <button class="btn btn-sm btn-light">Reproducir</button>
                 <button class="btn btn-sm btn-outline-light">Guardar</button>
               </div>
             </div>
           </div>
 
+          <!-- Recomendados -->
           <h6 class="mt-4 mb-2">Recomendados</h6>
           <div class="row row-cols-2 row-cols-md-3 g-3">
             <div class="col">
               <div class="playlist-card d-flex gap-2">
-                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Chase" width="64" height="64"
-                  class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Chase" class="rounded-album playlist-img"
+                  alt="cover">
                 <div>
                   <div class="fw-bold">Pop rising</div>
                   <div class="muted small">Playlist • 30 canciones</div>
@@ -179,8 +128,8 @@
             </div>
             <div class="col">
               <div class="playlist-card d-flex gap-2">
-                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Andrea" width="64" height="64"
-                  class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Andrea" class="rounded-album playlist-img"
+                  alt="cover">
                 <div>
                   <div class="fw-bold">Acoustic vibes</div>
                   <div class="muted small">Playlist • 45 canciones</div>
@@ -189,8 +138,8 @@
             </div>
             <div class="col">
               <div class="playlist-card d-flex gap-2">
-                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Nolan" width="64" height="64"
-                  class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Nolan" class="rounded-album playlist-img"
+                  alt="cover">
                 <div>
                   <div class="fw-bold">Lo mejor de 2025</div>
                   <div class="muted small">Playlist • 50 canciones</div>
@@ -199,12 +148,13 @@
             </div>
           </div>
 
+          <!-- Tus playlists -->
           <h6 class="mt-4 mb-2">Tus playlists</h6>
           <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
             <div class="col">
               <div class="playlist-card d-flex gap-3 align-items-center">
-                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Eliza" width="80" height="80"
-                  class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Eliza"
+                  class="rounded-album playlist-large-img" alt="cover">
                 <div>
                   <div class="fw-bold">Mi lista 1</div>
                   <div class="muted small">20 canciones</div>
@@ -213,8 +163,8 @@
             </div>
             <div class="col">
               <div class="playlist-card d-flex gap-3 align-items-center">
-                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Ryker" width="80" height="80"
-                  class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Ryker"
+                  class="rounded-album playlist-large-img" alt="cover">
                 <div>
                   <div class="fw-bold">Relax</div>
                   <div class="muted small">34 canciones</div>
@@ -223,9 +173,8 @@
             </div>
             <div class="col">
               <div class="playlist-card d-flex gap-3 align-items-center">
-                <img
-                  src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sawyer&backgroundColor=059ff2,71cf62,d84be5,d9915b,f6d594,fcbc34,c0aede"
-                  width="80" height="80" class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sawyer"
+                  class="rounded-album playlist-large-img" alt="cover">
                 <div>
                   <div class="fw-bold">Road Trip</div>
                   <div class="muted small">18 canciones</div>
@@ -234,8 +183,8 @@
             </div>
             <div class="col">
               <div class="playlist-card d-flex gap-3 align-items-center">
-                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sadie" width="80" height="80"
-                  class="rounded-album" alt="cover">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sadie"
+                  class="rounded-album playlist-large-img" alt="cover">
                 <div>
                   <div class="fw-bold">Workout</div>
                   <div class="muted small">40 canciones</div>
@@ -246,23 +195,22 @@
 
         </div>
 
+        <!-- Sidebar derecho -->
         <div class="col-lg-4">
           <div class="mb-3">
             <h6 class="mb-2">Hecho para ti</h6>
             <div class="d-flex gap-2 flex-column">
               <div class="playlist-card d-flex gap-2 align-items-center">
-                <img
-                  src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sadie&backgroundColor=059ff2,71cf62,d84be5,d9915b,f6d594,fcbc34,c0aede"
-                  width="56" height="56" class="rounded-album" alt="mix">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sadie"
+                  class="rounded-album playlist-small-img" alt="mix">
                 <div>
                   <div class="fw-bold">Descubrimientos</div>
                   <div class="muted small">Listas basadas en tu gusto</div>
                 </div>
               </div>
               <div class="playlist-card d-flex gap-2 align-items-center">
-                <img
-                  src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Eliza&backgroundColor=059ff2,71cf62,d84be5,d9915b,f6d594,fcbc34,c0aede"
-                  width="56" height="56" class="rounded-album" alt="mix">
+                <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Eliza"
+                  class="rounded-album playlist-small-img" alt="mix">
                 <div>
                   <div class="fw-bold">Mezcla diaria</div>
                   <div class="muted small">Canciones nuevas para ti</div>
@@ -283,40 +231,44 @@
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
+      <section id="musica" class="row g-4">
+        <h1>Música</h1>
+
+      </section>
+        
+      <section id="podcast" class="row g-4">
+        <h1>Podcasts</h1>
+      </section>
+
+      <section id="playlist" class="row g-4">
+        <h1>Playlist</h1>
+      </section>
     </main>
   </div>
 
-  <div class="track-player fixed-bottom">
+  <!-- TRACK PLAYER -->
+  <div class="track-player fixed-bottom d-flex justify-content-between align-items-center p-2 gap-3">
     <div class="d-flex align-items-center gap-3" style="width:260px">
-      <img
-        src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Ryker&backgroundColor=059ff2,71cf62,d84be5,d9915b,f6d594,fcbc34,c0aede"
-        width="56" height="56" class="rounded-album" alt="now">
+      <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Ryker" class="rounded-album track-img" alt="now">
       <div>
         <div class="fw-bold">Now Playing - Song Title</div>
         <div class="muted small">Artist • Album</div>
       </div>
     </div>
     <div class="d-flex align-items-center justify-content-center flex-grow-1">
-      <div class="d-flex align-items-center gap-3">
-        <button class="btn-prev">
-          <i class="bi bi-skip-start-fill"></i>
-        </button>
-        <button class="btn-play">
-          <i class="bi bi-play-fill"></i>
-        </button>
-        <button class="btn-next">
-          <i class="bi bi-skip-end-fill"></i>
-        </button>
+      <div class="d-flex align-items-center gap-3 flex-wrap">
+        <button class="btn-prev"><i class="bi bi-skip-start-fill"></i></button>
+        <button class="btn-play"><i class="bi bi-play-fill"></i></button>
+        <button class="btn-next"><i class="bi bi-skip-end-fill"></i></button>
       </div>
     </div>
     <div class="volume-container d-flex align-items-center gap-2">
       <i class="bi bi-volume-down-fill"></i>
-      <input type="range" min="0" max="100" value="40" class="volume-slider-simple">
+      <input type="range" min="0" max="100" value="40" class="volume-slider-fill">
       <i class="bi bi-volume-up-fill"></i>
     </div>
-  </div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

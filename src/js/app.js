@@ -1,5 +1,12 @@
 // Importamos Bootstrap desde node_modules
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap";
+import { Spotify } from "./application/mini-spotify";
 
-// Ejemplo de JS
+let spotify = new Spotify();
+
+document.addEventListener("DOMContentLoaded", async () => {
+    spotify.renderAppSectionsButtons();
+    spotify.displayCurrentSection();
+});
+
