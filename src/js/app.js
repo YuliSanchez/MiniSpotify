@@ -8,5 +8,9 @@ let spotify = new Spotify();
 document.addEventListener("DOMContentLoaded", async () => {
     spotify.renderAppSectionsButtons();
     spotify.displayCurrentSection();
+    spotify.sectionInicio.loadDummyData();
+    spotify.sectionInicio.renderRecommended();
+    spotify.sectionInicio.renderPlayList();
+    console.log(spotify);
 });
 
