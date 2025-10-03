@@ -227,8 +227,8 @@ body {
 
 /* Playlists pequeñas */
 .playlist-img {
-  width: 64px;
-  height: 64px;
+  width: 60px;
+  height: 60px;
   object-fit: cover;
 }
 
@@ -526,4 +526,361 @@ body {
 
 .btn-icon i {
   font-size: 1rem; /* antes estaba 1.2rem, ahora más pequeño */
+}
+
+/* === Estilo general de las cards de música === */
+#musica .card {
+  background-color: #181818;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+#musica .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Imagen dentro de la card */
+#musica .card img {
+  border-radius: 12px 12px 0 0;
+  transition: transform 0.3s ease;
+}
+
+#musica .card:hover img {
+  transform: scale(1.05);
+}
+
+/* Títulos y texto */
+#musica .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+#musica .card-text {
+  font-size: 0.85rem;
+  color: #b3b3b3;
+}
+
+/* === Botón Play que aparece en hover === */
+.card-play-btn {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  width: 50px;
+  height: 50px;
+  background: #1db954;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: white;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  cursor: pointer;
+}
+
+/* Mostrar el botón solo cuando se pasa el mouse */
+#musica .card:hover .card-play-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.btn-play-card {
+  position: absolute;
+  right: 10px;       /* siempre a la derecha de la card */
+  top: 50%;           /* centrado verticalmente */
+  transform: translateY(-50%); /* ajustar al centro */
+  background: #1DB954;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.playlist-card:hover .btn-play-card {
+  opacity: 1;
+}
+.mix-card {
+  background: #181818;
+  border-radius: 8px;
+  padding: 15px 20px;        /* más padding */
+  display: flex;
+  align-items: center;
+  position: relative;  
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-height: 120px;          /* altura mayor */
+}
+
+.mix-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.6);
+}
+
+.mix-img {
+  width: 90px;                /* imagen más grande */
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.mix-play-btn {
+  position: absolute;
+  right: 15px;                
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1DB954;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 48px;                /* botón más grande */
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.mix-card:hover .mix-play-btn {
+  opacity: 1;
+}
+
+.station-card {
+  background: #181818;
+  border-radius: 8px;
+  padding: 10px 15px;        /* más padding para que se vea más grande */
+  display: flex;
+  align-items: center;
+  position: relative;  
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-height: 90px;           /* aumenta la altura mínima */
+}
+
+.station-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+}
+
+.station-img {
+  width: 70px;                /* imagen más grande */
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.station-play-btn {
+  position: absolute;
+  right: 12px;                /* un poquito más separada del borde */
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1DB954;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 40px;                /* botón un poco más grande */
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.6);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.station-card:hover .station-play-btn {
+  opacity: 1;
+}
+
+.daily-card {
+  background: #181818;
+  border-radius: 8px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-height: 90px;
+}
+
+.daily-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+}
+
+.daily-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.daily-play-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1DB954;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.6);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.daily-card:hover .daily-play-btn {
+  opacity: 1;
+}
+
+.daily-banner {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  padding: 5px 10px;
+  text-align: left;
+}
+
+/* Cada canción */
+.song-item {
+  background: #181818;          /* mismo color que tus Mixes */
+  border-radius: 8px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  position: relative;  
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 10px;          /* espacio entre canciones */
+}
+
+.song-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+  cursor: pointer;
+}
+
+/* Número de canción */
+.song-number {
+  width: 25px;
+  text-align: center;
+  color: #b3b3b3;
+  flex-shrink: 0;
+}
+
+/* Imagen de la canción */
+.song-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* Información de la canción */
+.song-info {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px; /* separa del número y la imagen */
+}
+
+.song-title {
+  font-size: 1rem;
+  margin: 0;
+  color: #fff;
+}
+
+.song-artist-album {
+  font-size: 0.85rem;
+  color: #fff;
+  margin-top: 2px;
+}
+
+/* Duración */
+.song-duration {
+  width: 50px;
+  text-align: right;
+  flex-shrink: 0;
+  color: #b3b3b3;
+  margin-left: 10px;
+}
+
+/* Botón de play flotante */
+.song-play-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1DB954;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  z-index: 2;
+}
+
+.song-item:hover .song-play-btn {
+  opacity: 1;
+}
+
+/* Imagen de la cabecera de la playlist */
+.playlist-cover {
+  width: 150px;      /* ajusta según necesites */
+  height: 150px;     /* mantiene proporción cuadrada */
+  object-fit: cover; /* asegura que la imagen no se distorsione */
+  border-radius: 12px; /* esquinas redondeadas */
+  flex-shrink: 0;
+}
+
+.playlist-title {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.playlist-description {
+  font-size: 0.95rem;
+  color: #fff;
 }

@@ -199,7 +199,7 @@
         <div class="col-lg-4">
           <div class="mb-3">
             <h6 class="mb-2">Hecho para ti</h6>
-            <div class="d-flex gap-2 flex-column">
+            <div id="foryou-container" class="d-flex gap-2 flex-column">
               <div class="playlist-card d-flex gap-2 align-items-center">
                 <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sadie"
                   class="rounded-album playlist-small-img" alt="mix">
@@ -222,29 +222,355 @@
           <div>
             <h6 class="mb-2">Top charts</h6>
             <div class="playlist-card p-3">
-              <ol class="mb-0 small muted">
-                <li>1. Song A — Artist</li>
-                <li>2. Song B — Artist</li>
-                <li>3. Song C — Artist</li>
-                <li>4. Song D — Artist</li>
+              <ol id="charts-ol" class="mb-0 small muted">
               </ol>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="musica" class="row g-4">
-        <h1>Música</h1>
+      <section id="musica" class="p-4">
+        <!--Playlist Diarias-->
+        <h6 class="mt-4 mb-2">Playlists Diarias</h6>
+        <div id="playlistmusic-container" class="row g-3">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=George" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 1</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
 
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Andrea" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 2</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Nolan" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 3</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Eliza" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 4</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <!-- Fila 2 -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Ryker" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 5</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sawyer" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 6</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sadie" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 7</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="daily-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Chase" class="daily-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Mix 8</h5>
+                <p class="card-text">Tus canciones favoritas</p>
+              </div>
+              <button class="daily-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tus mixes más escuchados -->
+        <h3 class="mt-5 mb-3 text-white">Tus mixes más escuchados</h3>
+        <div class="row g-3">
+          <div class="col-md-3">
+            <div class="mix-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Sawyer" class="mix-img" alt="cover">
+              <div class="card-body">
+                <div class="daily-banner">
+                  <h5 class="mb-0">Rock Mix</h5>
+                </div>
+                <p class="card-text">Tus clásicos de siempre.</p>
+                <p class="card-text">Artistas: Artist A, Artist B, Artist C</p>
+              </div>
+              <button class="mix-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="mix-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Andrea" class="mix-img" alt="cover">
+              <div class="card-body">
+                <div class="daily-banner">
+                  <h5 class="mb-0">Acoustic Vibes</h5>
+                </div>
+                <p class="card-text">Relájate con estas canciones.</p>
+                <p class="card-text">Artistas: Artist A, Artist B, Artist C</p>
+              </div>
+              <button class="mix-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="mix-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=George" class="mix-img" alt="cover">
+              <div class="card-body">
+                <div class="daily-banner">
+                  <h5 class="mb-0">Pop Mix</h5>
+                </div>
+                <p class="card-text">Lo mejor del pop actual.</p>
+                <p class="card-text">Artistas: Artist A, Artist B, Artist C</p>
+              </div>
+              <button class="mix-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="mix-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Eliza" class="mix-img" alt="cover">
+              <div class="card-body">
+                <div class="daily-banner">
+                  <h5 class="mb-0">Mix 1</h5>
+                </div>
+                <p class="card-text">Tu selección personalizada.</p>
+                <p class="card-text">Artistas: Artist A, Artist B, Artist C</p>
+              </div>
+              <button class="mix-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estaciones recomendadas -->
+        <h3 class="mt-5 mb-3 text-white">Estaciones recomendadas</h3>
+        <div class="row g-3">
+          <div class="col-md-3">
+            <div class="station-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Jazz" class="station-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Jazz FM</h5>
+                <p class="card-text">Lo mejor del jazz clásico.</p>
+              </div>
+              <button class="station-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="station-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Pop" class="station-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Pop Hits</h5>
+                <p class="card-text">Éxitos pop actuales 24/7.</p>
+              </div>
+              <button class="station-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="station-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Rock" class="station-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Rock Station</h5>
+                <p class="card-text">Clásicos y rock moderno.</p>
+              </div>
+              <button class="station-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="station-card d-flex gap-2 align-items-center position-relative">
+              <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Chill" class="station-img" alt="cover">
+              <div class="card-body">
+                <h5 class="card-title">Chill Vibes</h5>
+                <p class="card-text">Música relajante para tu día.</p>
+              </div>
+              <button class="station-play-btn"><i class="bi bi-play-fill"></i></button>
+            </div>
+          </div>
+        </div>
       </section>
-        
+
       <section id="podcast" class="row g-4">
         <h1>Podcasts</h1>
       </section>
 
-      <section id="playlist" class="row g-4">
-        <h1>Playlist</h1>
+      <section id="playlist" class="p-4">
+        <!-- Cabecera de la playlist -->
+        <div class="playlist-header d-flex align-items-center gap-3 mb-4">
+          <img id="img-Playlist" src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Playlist" class="playlist-cover"
+            alt="Playlist Cover">
+          <div>
+            <h2 id="title-Playlist" class="playlist-title mb-1">Mi Playlist Favorita</h2>
+            <p id="description-Playlist" class="playlist-description mb-0">Una selección de mis canciones favoritas.</p>
+          </div>
+        </div>
+
+        <!-- Lista de canciones -->
+        <div class="playlist-songs list-group">
+          <!-- Canción 1 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">1</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song1" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción A</h5>
+              <p class="song-artist-album mb-0 ">Artista A • Álbum A</p>
+            </div>
+            <div class="song-duration text-muted">3:45</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 2 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">2</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song2" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción B</h5>
+              <p class="song-artist-album mb-0">Artista B • Álbum B</p>
+            </div>
+            <div class="song-duration text-muted">4:12</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 3 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">3</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song3" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción C</h5>
+              <p class="song-artist-album mb-0">Artista C • Álbum C</p>
+            </div>
+            <div class="song-duration text-muted">3:58</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 4 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">4</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song4" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción D</h5>
+              <p class="song-artist-album mb-0">Artista D • Álbum D</p>
+            </div>
+            <div class="song-duration text-muted">4:20</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 5 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">5</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song5" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción E</h5>
+              <p class="song-artist-album mb-0 ">Artista E • Álbum E</p>
+            </div>
+            <div class="song-duration text-muted">3:50</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 6 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">6</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song6" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción F</h5>
+              <p class="song-artist-album mb-0">Artista F • Álbum F</p>
+            </div>
+            <div class="song-duration text-muted">4:05</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 7 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">7</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song7" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción G</h5>
+              <p class="song-artist-album mb-0 ">Artista G • Álbum G</p>
+            </div>
+            <div class="song-duration text-muted">3:33</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 8 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">8</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song8" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción H</h5>
+              <p class="song-artist-album mb-0 ">Artista H • Álbum H</p>
+            </div>
+            <div class="song-duration text-muted">4:10</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 9 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">9</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song9" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción I</h5>
+              <p class="song-artist-album mb-0">Artista I • Álbum I</p>
+            </div>
+            <div class="song-duration text-muted">3:55</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+
+          <!-- Canción 10 -->
+          <div class="song-item d-flex align-items-center gap-3 position-relative">
+            <div class="song-number">10</div>
+            <img src="https://api.dicebear.com/9.x/fun-emoji/svg?seed=Song10" class="song-img" alt="Song cover">
+            <div class="song-info flex-grow-1">
+              <h5 class="song-title mb-1">Canción J</h5>
+              <p class="song-artist-album mb-0">Artista J • Álbum J</p>
+            </div>
+            <div class="song-duration text-muted">4:00</div>
+            <button class="song-play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+        </div>
       </section>
+
     </main>
   </div>
 

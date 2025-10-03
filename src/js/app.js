@@ -11,6 +11,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     spotify.sectionInicio.loadDummyData();
     spotify.sectionInicio.renderRecommended();
     spotify.sectionInicio.renderPlayList();
-    console.log(spotify);
+    spotify.sectionInicio.renderForYou();
+    spotify.sectionInicio.renderTopCharts();
+    spotify.sectionMusica.loadDummyDataMusic();
+    spotify.sectionMusica.renderPlayListMusic();
+    console.log(spotify.sectionMusica);
 });
 
